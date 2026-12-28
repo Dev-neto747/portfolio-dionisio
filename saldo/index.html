@@ -1,0 +1,8 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Saldo • Fluxo de caixa</title>
+<link rel="stylesheet" href="style.css"><body><header><b><i>◩</i> saldo</b><button id="csv">Exportar CSV ↓</button><button id="restore">Restaurar exemplo</button></header>
+<main><div class="row"><div><h1>Fluxo de caixa</h1><em>Conta demo · Dados locais</em></div><button id="add">+ Novo lançamento</button></div>
+<section></section><aside><div class="row"><h2>Últimos seis meses</h2><em><b style="color:#6044eb">●</b> Entradas　<b style="color:#ff947b">●</b> Saídas</em></div><div id="graph"></div></aside><aside><div class="row"><h2>Resumo mensal</h2><select id="month" aria-label="Mês"></select></div><p id="balance"></p></aside>
+<aside><div class="row"><h2>Lançamentos</h2><select aria-label="Filtrar"><option>Todos</option><option>Entradas</option><option>Saídas</option></select></div><input id="search" type="search" placeholder="Buscar descrição" aria-label="Buscar lançamentos"><div id="list"></div></aside></main>
+<dialog><form><div class="row"><h2>Novo lançamento</h2><button type="button" onclick="$('dialog').close()">Fechar</button></div><label>Descrição<input required maxlength="45" pattern=".*[^ ].*"></label><label>Tipo<select><option>Entrada</option><option>Saída</option></select></label><label>Valor em reais<input type="number" min=".01" max="9999999" step=".01" required></label><button>Salvar</button></form></dialog>
+<footer>Projeto demonstrativo · <a href="../index.html">Voltar ao portfólio ↗</a></footer>
+<script src="app.js"></script></body></html>

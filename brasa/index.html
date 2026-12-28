@@ -1,0 +1,7 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Brasa! • Cardápio</title>
+<link rel="stylesheet" href="style.css"><body><header><b>Brasa!</b><nav><a href="#menu">Cardápio</a>　<a href="#duvidas">Dúvidas</a></nav><button id="cart">Sacola · 0</button></header>
+<section><div><small>BRASA!  /  SMASH BURGER</small><h1>FOME DE<br>VERDADE.</h1><a href="#menu">Ver cardápio ↓</a></div><img src="burger.jpg" alt="Smash duplo com cheddar"></section>
+<main id="menu"><h2>Cardápio</h2></main><div id="duvidas"><h2>Antes de pedir</h2><details><summary>Posso personalizar o lanche?</summary>Sim! Selecione o lanche e escolha os extras antes de adicionar à sacola.</details><details><summary>Como faço para retirar?</summary>Esta é uma loja demonstrativa. Você pode montar e copiar o pedido para testar a experiência.</details></div><dialog id="custom"><form><div class="row"><h2 id="food"></h2><button type="button" onclick="this.closest('dialog').close()">Fechar</button></div><img id="dish" alt=""><p id="description"></p><label><input type="checkbox" value="4"> Cheddar extra (+ R$ 4)</label><label><input type="checkbox" value="6"> Bacon (+ R$ 6)</label><button id="confirm"></button></form></dialog>
+<dialog><div class="row"><h2>Sacola</h2><button onclick="this.closest('dialog').close()">Fechar</button></div><div id="items"></div></dialog>
+<footer>Projeto demonstrativo · <a href="../index.html">Voltar ao portfólio ↗</a></footer>
+<script src="app.js"></script></body></html>

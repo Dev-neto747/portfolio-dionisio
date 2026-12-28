@@ -1,0 +1,6 @@
+PORTFÓLIO V3
+Abra a pasta PortfolioV3 no VS Code e pressione F5, ou abra index.html no Chrome.
+Na Vercel, publique o conteúdo desta pasta como site estático, incluindo as subpastas.
+O contato comercial aparece publicamente no rodapé e em contato.html. Para mudar, substitua o endereço em todos os HTML e em motion.js.
+O botão de orçamento prepara um mailto. Quem solicita precisa confirmar o envio no próprio aplicativo. Não há banco de contatos ou envio automático.
+Brasa, Terra e Saldo são simulações locais com dados de exemplo. Aurum é uma demonstração externa. As imagens são ilustrativas. Revise textos e dados antes de publicar.
